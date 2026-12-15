@@ -1,5 +1,5 @@
 {
-  "name": "@local/warmbly-mcp",
+  "name": "dsh-warmbly-mcp",
   "version": "1.0.0",
   "private": true,
   "type": "module",

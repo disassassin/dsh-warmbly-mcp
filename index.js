@@ -66,7 +66,7 @@ export function apply(ctx, config) {
   )
   ctx.inject(['mcpAccounts'], (scope) => {
     scope.effect(
-      () => scope.mcpAccounts.register({ server: 'warmbly', packageName: '@local/warmbly-mcp', copy }),
+      () => scope.mcpAccounts.register({ server: 'warmbly', packageName: 'dsh-warmbly-mcp', copy }),
       'warmbly: Plugins page account',
     )
   })

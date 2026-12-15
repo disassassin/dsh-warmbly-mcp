@@ -1,6 +1,6 @@
 - insert:
     - id: warmbly-mcp
-      name: '@local/warmbly-mcp'
+      name: 'dsh-warmbly-mcp'
       inject: [credentials]
       # Optional: point at your own Warmbly instance (defaults to Warmbly Cloud)
       config:

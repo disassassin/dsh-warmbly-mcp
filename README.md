@@ -9,7 +9,7 @@ By default the bundle connects to Warmbly Cloud (`https://api.warmbly.com/v1/mcp
 ```yaml
 - insert:
     - id: warmbly-mcp
-      name: '@local/warmbly-mcp'
+      name: 'dsh-warmbly-mcp'
       inject: [credentials]
       config:
         url: https://warmbly.example.com/v1/mcp
