@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Warmbly MCP connection",
+    "description": "Connects the Warmbly workspace (email warm-up, cold campaigns, shared inbox) over remote MCP with OAuth sign-in. Tools appear as mcp__warmbly__*.",
+    "detail": "docs/DETAIL.md"
+  }
+}
