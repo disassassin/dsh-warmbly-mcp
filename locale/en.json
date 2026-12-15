@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Warmbly MCP connection",
-    "description": "Connects the Warmbly workspace (email warm-up, cold campaigns, shared inbox) over remote MCP with OAuth sign-in. Tools appear as mcp__warmbly__*.",
+    "description": "Connects the Warmbly workspace (email warm-up, cold campaigns, shared inbox) over remote MCP with OAuth sign-in. Works with Warmbly Cloud by default; set the Endpoint URL to use your own or a self-hosted instance. Tools appear as mcp__warmbly__*.",
     "detail": "docs/DETAIL.md"
   }
 }

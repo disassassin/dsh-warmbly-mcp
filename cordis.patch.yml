@@ -2,4 +2,6 @@
     - id: warmbly-mcp
       name: '@local/warmbly-mcp'
       inject: [credentials]
-      config: {}
+      # Optional: point at your own Warmbly instance (defaults to Warmbly Cloud)
+      config:
+        url: https://api.warmbly.com/v1/mcp
